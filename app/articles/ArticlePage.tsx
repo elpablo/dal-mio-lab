@@ -26,7 +26,9 @@ export function getArticleMetadata(
 ): Metadata {
   const canonicalPath = getArticlePath(language, article.slug);
   const socialImagePath = article.socialImage ?? siteSocialImagePath;
-  const socialTitle = `Dal mio Lab #${article.number} — ${article.title}`;
+  const socialTitle = article.number === undefined
+    ? article.title
+    : `Dal mio Lab #${article.number} — ${article.title}`;
   const alternateLanguages = article.alternateLanguage
     ? {
         it: language === "it"
@@ -105,7 +107,7 @@ export default function ArticlePage({ article, language }: ArticlePageProps) {
       <main>
         <header className="article-header">
           <div className="article-header__meta">
-            <span className="article-number">#{String(article.number).padStart(2, "0")}</span>
+            <span className="article-number">{article.number === undefined ? "Speciale di Natale" : `#${String(article.number).padStart(2, "0")}`}</span>
             {article.date && (
               <time dateTime={article.date}>{formatArticleDate(article.date, language)}</time>
             )}
@@ -147,6 +149,7 @@ export default function ArticlePage({ article, language }: ArticlePageProps) {
               )}
             </aside>
           )}
+          {article.editorialNote && <p className="editorial-note">{article.editorialNote}</p>}
         </article>
 
         <ArticleSharing
@@ -168,7 +171,7 @@ export default function ArticlePage({ article, language }: ArticlePageProps) {
                   {language === "it" ? "← Articolo precedente" : "← Previous article"}
                 </span>
                 <span className="article-navigation__title">
-                  #{String(previousArticle.number).padStart(2, "0")} — {previousArticle.title}
+                  {previousArticle.number === undefined ? "Speciale di Natale" : `#${String(previousArticle.number).padStart(2, "0")}`} — {previousArticle.title}
                 </span>
               </Link>
             )}
@@ -181,7 +184,7 @@ export default function ArticlePage({ article, language }: ArticlePageProps) {
                   {language === "it" ? "Articolo successivo →" : "Next article →"}
                 </span>
                 <span className="article-navigation__title">
-                  #{String(nextArticle.number).padStart(2, "0")} — {nextArticle.title}
+                  {nextArticle.number === undefined ? "Speciale di Natale" : `#${String(nextArticle.number).padStart(2, "0")}`} — {nextArticle.title}
                 </span>
               </Link>
             )}

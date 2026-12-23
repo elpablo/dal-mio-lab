@@ -48,7 +48,7 @@ function ArticleCard({ article, language }: { article: Article; language: Articl
   return (
     <article className="article-card">
       <div className="article-card__topline">
-        <span className="article-number">#{String(article.number).padStart(2, "0")}</span>
+        <span className="article-number">{article.number === undefined ? "Speciale di Natale" : `#${String(article.number).padStart(2, "0")}`}</span>
         {article.date && (
           <time dateTime={article.date}>{formatArticleDate(article.date, language)}</time>
         )}

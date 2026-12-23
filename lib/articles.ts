@@ -8,10 +8,11 @@ const contentDirectory = path.join(process.cwd(), "content");
 export type Article = {
   slug: string;
   title: string;
-  number: number;
+  number?: number;
   lang: ArticleLanguage;
   date?: string;
   excerpt: string;
+  editorialNote?: string;
   tags: string[];
   socialImage?: string;
   alternateLanguage?: {
@@ -91,7 +92,11 @@ export function getAllArticles(language: ArticleLanguage = "it"): Article[] {
     .filter((filename) => filename.endsWith(".md"))
     .map(articleFromFile)
     .filter((article) => article.lang === language)
-    .sort((first, second) => second.number - first.number);
+    .sort((first, second) => {
+      if (first.number === undefined) return -1;
+      if (second.number === undefined) return 1;
+      return second.number - first.number;
+    });
 }
 
 export function getArticleBySlug(
