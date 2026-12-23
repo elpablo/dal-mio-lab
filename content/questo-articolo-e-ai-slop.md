@@ -15,6 +15,7 @@ discussion:
     - "Vi è mai capitato di apprezzare un contenuto e di cambiare opinione dopo aver scoperto che era stato realizzato con l'aiuto dell'intelligenza artificiale?"
     - "E, soprattutto, che cosa rende autentico un contenuto: il modo in cui è stato prodotto, le idee che contiene o la responsabilità che si assume chi decide di pubblicarlo?"
     - "Mi piacerebbe confrontarmi anche con chi ha una visione completamente diversa dalla mia."
+  linkedinPost: https://lnkd.in/p/ei3G63Ki
 ---
 
 # Questo articolo è AI Slop?
