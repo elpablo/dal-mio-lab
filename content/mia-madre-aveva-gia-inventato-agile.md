@@ -1,5 +1,5 @@
 ---
-title: "Mia madre aveva già inventato Agile. Solo che non vendeva corsi."
+title: Mia madre aveva già inventato Agile. Solo che non vendeva corsi.
 lang: it
 date: "2026-12-24"
 excerpt: "Prima di Scrum, Kanban ed Extreme Programming esisteva già un framework organizzativo straordinariamente efficace. Lo abbiamo sperimentato tutti, senza pagare alcun corso di formazione: il metodo MAMMA®."
@@ -7,12 +7,13 @@ tags:
   - Agile
   - Software Engineering
   - Humor
-socialImage: "/og-mamma-christmas.png"
+socialImage: /og-mamma-christmas.png
 discussion:
-  title: "Quali altre pratiche delle metodologie agili avevano già inventato le vostre mamme?"
+  title: Quali altre pratiche delle metodologie agili avevano già inventato le vostre mamme?
   paragraphs:
-    - "Contribuite anche voi all'evoluzione del metodo MAMMA®!"
-editorialNote: "Il framework, la certificazione e l'uso del simbolo ® hanno finalità esclusivamente satiriche."
+    - Contribuite anche voi all'evoluzione del metodo MAMMA®!
+  linkedinPost: https://lnkd.in/p/dwr7CJri
+editorialNote: Il framework, la certificazione e l'uso del simbolo ® hanno finalità esclusivamente satiriche.
 ---
 
 # Mia madre aveva già inventato Agile. Solo che non vendeva corsi.
